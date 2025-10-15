@@ -1,0 +1,264 @@
+/* Reset & Base */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f6f9;
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;  
+  width: 240px;
+  background: linear-gradient(180deg, #02041e, #3949ab); /* gradasi */
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 1rem;
+  overflow-y: auto;
+  border-top-right-radius: 18px;  /* radius sisi kanan */
+  border-bottom-right-radius: 18px;
+  box-shadow: 3px 0 12px rgba(0, 0, 0, 0.2); /* efek bayangan */
+  transition: all 0.3s ease-in-out;
+}
+
+.sidebar h2 {
+  font-size: 1.4rem;
+  margin-bottom: 2rem;
+  font-weight: bold;
+  text-align: center;
+  color: #fff;
+}
+
+/* List */
+.sidebar ul { 
+  list-style: none; 
+  padding: 0; 
+  margin: 0; 
+}
+
+.sidebar ul li { 
+  margin: 0.8rem 0; 
+}
+
+/* Link style */
+.sidebar ul li a {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Hover animation */
+.sidebar ul li a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateX(5px); /* geser dikit pas hover */
+}
+
+/* Aktif */
+.sidebar ul li a.active {
+  background: #fff;
+  color: #1a237e;
+  font-weight: bold;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  transform: translateX(5px);
+}
+
+/* Optional: animasi transisi masuk */
+.sidebar ul li a {
+  opacity: 0;
+  transform: translateX(-20px);
+  animation: fadeInLink 0.5s forwards;
+}
+
+.sidebar ul li:nth-child(1) a { animation-delay: 0.1s; }
+.sidebar ul li:nth-child(2) a { animation-delay: 0.2s; }
+.sidebar ul li:nth-child(3) a { animation-delay: 0.3s; }
+.sidebar ul li:nth-child(4) a { animation-delay: 0.4s; }
+.sidebar ul li:nth-child(5) a { animation-delay: 0.5s; }
+
+@keyframes fadeInLink {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Main Content */
+.main {
+  margin-left: 260px;
+  padding: 20px;
+  flex: 1;
+  overflow-x: auto;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f4f6fa;
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.header form button {
+  background: #e53935;
+  border: none;
+  padding: 0.5rem 1rem;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: background 0.3s;
+}
+.header form button:hover { background: #c62828; }
+
+/* Cards */
+.card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+}
+.card-header {
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #dee2e6;
+}
+.card-body {
+  padding: 1.25rem;
+}
+
+/* Video Player & Timeline */
+#videoPlayer {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+#videoTimeline {
+  position: relative;
+  margin-top: 10px;
+  background: #e0e0e0;
+  border-radius: 6px;
+  height: 12px;
+}
+#progressBar {
+  background: #007bff;
+  height: 100%;
+  border-radius: 6px;
+}
+#videoTimeline .marker {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 12px;
+  height: 12px;
+  background: red;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #fff;
+  box-shadow: 0 0 4px rgba(0,0,0,0.2);
+}
+
+/* Tables */
+.table {
+  margin-bottom: 0;
+}
+.table thead {
+  background: #212529;
+  color: #fff;
+}
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: #f9fafb;
+}
+.table td, .table th {
+  vertical-align: middle;
+}
+.btn-danger.btn-sm {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+
+/* --- FORM ADD NEW THREAT --- */
+.form-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+.form-card h5 {
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #1a237e;
+}
+.form-card label {
+  font-weight: 500;
+  margin-top: 0.5rem;
+}
+.form-card input {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ced4da;
+}
+.form-card button {
+  margin-top: 1rem;
+  background: #1a73e8;
+  border: none;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.form-card button:hover {
+  background: #1557b0;
+}
+
+/* --- TABLE EXISTING THREATS --- */
+.table-modern {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.table-modern thead {
+  background: #1a237e;
+  color: #fff;
+}
+.table-modern th,
+.table-modern td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+.table-modern tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+.table-modern tbody tr:hover {
+  background: #f1f1f1;
+}
+.table-modern button {
+  background: #e53935;
+  border: none;
+  padding: 0.3rem 0.7rem;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.table-modern button:hover {
+  background: #c62828;
+}
+
+

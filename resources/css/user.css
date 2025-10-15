@@ -1,0 +1,76 @@
+/* public/css/user.css */
+
+/* Reset dasar */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+/* Navbar User - Topbar Style */
+.user-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #1e293b, #0f172a); /* gradasi */
+    padding: 14px 32px;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #38bdf8;
+}
+
+.user-navbar .nav-logo {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.user-navbar .nav-logo:hover {
+    color: #38bdf8; /* biru terang */
+}
+
+.user-navbar .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.user-navbar .nav-username {
+    font-weight: 500;
+    font-size: 1rem;
+    color: #e2e8f0;
+}
+
+/* Logout Button */
+.logout-form {
+    margin: 0;
+}
+
+.btn-logout {
+    background: #ef4444;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.btn-logout:hover {
+    background: #dc2626;
+    transform: translateY(-2px);
+}
+
+/* Main Content */
+.user-content {
+    padding: 20px 0;
+    min-height: calc(100vh - 70px);
+}
